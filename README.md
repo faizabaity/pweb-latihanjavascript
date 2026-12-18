@@ -1,1 +1,1 @@
-# pweb-latihanjavascript
+# Latihan JavaScript - Student Registration
